@@ -5,7 +5,7 @@ __all__ = ["All", "Any", "Combinable", "Equatable", "Not", "Orderable"]
 from collections import UserList
 from collections.abc import Callable, Iterable
 from functools import reduce
-from operator import and_, or_
+from operator import and_, or_  # type: ignore
 from typing import Any as Any_
 
 # dependencies
@@ -221,7 +221,7 @@ class All(UserList[Any_], Combinable, Equatable):
     """
 
     def __eq__(self, other: Any_) -> Any_:
-        return reduce(and_, (other == cond for cond in self))
+        return reduce(and_, (other == cond for cond in self))  # type: ignore
 
 
 class Any(UserList[Any_], Combinable, Equatable):
@@ -251,7 +251,7 @@ class Any(UserList[Any_], Combinable, Equatable):
     """
 
     def __eq__(self, other: Any_) -> Any_:
-        return reduce(or_, (other == cond for cond in self))
+        return reduce(or_, (other == cond for cond in self))  # type: ignore
 
 
 class Not(Combinable, Equatable):
