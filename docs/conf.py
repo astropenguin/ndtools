@@ -18,6 +18,6 @@ html_theme_options = {
     ],
     "switcher": {
         "json_url": "https://astropenguin.github.io/ndtools/_static/switcher.json",
-        "version_match": "1.1.0",
+        "version_match": "1.2.0",
     },
 }

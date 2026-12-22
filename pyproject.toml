@@ -1,6 +1,6 @@
 [project]
 name = "ndtools"
-version = "1.1.0"
+version = "1.2.0"
 description = "Collection of tools to extend multidimensional array operations"
 readme = "README.md"
 keywords = [
@@ -29,7 +29,7 @@ classifiers = [
 
 [[project.authors]]
 name = "Akio Taniguchi"
-email = "a-taniguchi@mail.kitami-it.ac.jp"
+email = "mail@taniguchiak.io"
 
 [project.license]
 file = "LICENSE"

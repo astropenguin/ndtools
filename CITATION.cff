@@ -9,7 +9,7 @@ type: software
 authors:
   - given-names: Akio
     family-names: Taniguchi
-    email: taniguchi.akio@gmail.com
+    email: mail@taniguchiak.io
     affiliation: Kitami Institute of Technology
     orcid: 'https://orcid.org/0000-0002-9695-6183'
 identifiers:
@@ -27,5 +27,5 @@ keywords:
   - pandas
   - xarray
 license: MIT
-version: 1.1.0
-date-released: '2026-02-04'
+version: 1.2.0
+date-released: '2026-12-22'
